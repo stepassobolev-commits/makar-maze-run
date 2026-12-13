@@ -1,0 +1,8 @@
+{
+  "appId": "com.makar.maze",
+  "appName": "Makar Maze Run",
+  "webDir": "public",
+  "server": {
+    "androidScheme": "https"
+  }
+}
